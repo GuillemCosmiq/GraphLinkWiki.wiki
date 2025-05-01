@@ -4,7 +4,7 @@ GraphLink is an UnrealEngine plugin that can be donwloaded from Fab at LINKTOSTO
 
 <img src="https://github.com/user-attachments/assets/2c0886ed-1543-4bde-91bd-e452ca018ae8" width="600"/>
 
-## Link modes
+## Link Modes
 The plugin allows for 3 link modes: Asset/Blueprint link, cpp (UHT) symbols link or hyperlink
 
 Here are some examples based on the target linking:
