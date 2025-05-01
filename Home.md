@@ -22,7 +22,7 @@ All of them can be double-clicked and would jump you into their target.
 
 ## How to set up a GraphLink node
 
-Setting up a GraphLink node is as easy as creating it from the BP nodes wizard and cusotmizing it on its details panel:
+Setting up a GraphLink node is as easy as creating it from the BP nodes wizard and customizing it on its details panel:
 
 <img src="https://github.com/user-attachments/assets/a8532d97-dcbb-476e-9f5f-c6e974607a71" width="600"/>
 
