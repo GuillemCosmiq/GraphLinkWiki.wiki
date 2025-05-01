@@ -5,7 +5,7 @@ GraphLink is an UnrealEngine plugin that can be donwloaded from Fab at LINKTOSTO
 <img src="https://github.com/user-attachments/assets/2c0886ed-1543-4bde-91bd-e452ca018ae8" width="600"/>
 
 ## Link Modes
-The plugin allows for 3 link modes: Asset/Blueprint link, cpp (UHT) symbols link or hyperlink
+The plugin allows for 3 link modes: Asset/Blueprint Link, C++(UHT) Symbols link or Hyperlink.
 
 Here are some examples based on the target linking:
 
@@ -17,7 +17,7 @@ Here are some examples based on the target linking:
 <img src="https://github.com/user-attachments/assets/164190fe-6a7d-44d3-9ff2-e5130d94fa9b" width="200"/>
 <img src="https://github.com/user-attachments/assets/0275d054-2033-449d-905d-a1776f1f78d8" width="200"/>
 
-All of them can be double-clicked and would jump you into their target
+All of them can be double-clicked and would jump you into their target.
 
 ## How to set up a Captured View
 When targeting Blueprints, we can define a target to by any node in any blueprint. It would also store the current view on that Blueprint (zoom and exact graph view position).
