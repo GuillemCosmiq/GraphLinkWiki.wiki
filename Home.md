@@ -1,4 +1,4 @@
-GraphLink is an UnrealEngine plugin that can be donwloaded from Fab at LINKTOSTORE
+GraphLink is an UnrealEngine plugin that can be downloaded from Fab at LINKTOSTORE
 
 > GraphLink allows you to quickly create visual links inside Blueprints to C++ code, Blueprints (and BP nodes), assets, or external websites. Streamline navigation and improve project organization.
 
