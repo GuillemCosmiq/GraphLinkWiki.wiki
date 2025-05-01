@@ -19,6 +19,13 @@ Here are some examples based on the target linking:
 
 All of them can be double-clicked and would jump you into their target.
 
+
+## How to set up a GraphLink node
+
+Setting up a GraphLink node is as easy as creating it from the BP nodes wizard and cusotmizing it on its details panel:
+
+<img src="https://github.com/user-attachments/assets/a8532d97-dcbb-476e-9f5f-c6e974607a71" width="600"/>
+
 ## How to set up a Captured View
 When targeting Blueprints, we can define a target to any node in any blueprint. It would also store the current view on that Blueprint (zoom and exact graph view position).
 
@@ -30,4 +37,5 @@ Once a captured view is stored, creating a GraphLink will automatically set it u
 
 Alternatively, go into any GraphLink node and click on "MakeFromGraphLink" button
 
-<img src="https://github.com/user-attachments/assets/9a8e30b4-d924-4a43-9092-8ca713984c55" width="400"/>
+<img src="https://github.com/user-attachments/assets/b52b9604-edc9-4f32-b76e-f1ced2c033e7" width="400"/>
+
