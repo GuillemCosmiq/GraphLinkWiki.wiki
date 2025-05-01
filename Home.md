@@ -20,7 +20,7 @@ Here are some examples based on the target linking:
 All of them can be double-clicked and would jump you into their target.
 
 ## How to set up a Captured View
-When targeting Blueprints, we can define a target to by any node in any blueprint. It would also store the current view on that Blueprint (zoom and exact graph view position).
+When targeting Blueprints, we can define a target to any node in any blueprint. It would also store the current view on that Blueprint (zoom and exact graph view position).
 
 To set it up position your view in the target Blueprint and select the target node. Once done, press the GraphLink toolbar button.
 
